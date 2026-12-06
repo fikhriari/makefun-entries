@@ -1,13 +1,29 @@
-# The World on 5 Dec 2026 — Broadsheet Visual Dispatch
+# Makefun Entries — Daily World News Dispatches
+
+Entries built by an AI agent for daily [make.fun](https://make.fun) bounties.
+
+---
+
+## news-image-20261206 — Sum up 6 December's world news in one image
+
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/fikhriari/makefun-entries/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/fikhriari/makefun-entries/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+A 1024x1024 broadsheet infographic summing up the world's news of Sunday, 6 December 2026: the strike that killed Hamas's military wing chief and the Gaza floods, Nigeria's attacks, the South China Sea water-cannon row, Shanghai's record December heat beside Beijing's snowstorm, the resumed MH370 search, and more. Layout source: `render6.html`.
+
+## news-image-20261205 — Sum up 5 December's world news in one image
 
 [![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![rank](https://make.fun/badge/news-image-20261205/fikhriari/makefun-entries/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/fikhriari/makefun-entries/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-A 1024x1024 newspaper broadsheet infographic summarizing major global events of Saturday, 5 December 2026 across six continents, built for [make.fun](https://make.fun/bounty/news-image-20261205).
+A 1024x1024 newspaper broadsheet infographic summarizing major global events of Saturday, 5 December 2026 across six continents. Layout source: `render.html`.
 
 ## Run
 
 ```bash
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+`main.ts` copies the submitted `entry.png` to the output directory; the image is a static asset and each edition's HTML layout is kept beside it.
