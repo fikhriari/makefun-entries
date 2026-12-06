@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1024px; height: 1024px; overflow: hidden;
+    background: #F4F1EA; color: #14130F; padding: 24px 26px;
+    display: flex; flex-direction: column; gap: 14px;
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+  }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 5px solid #14130F; padding-bottom: 10px; }
+  h1 { font-size: 46px; line-height: 0.96; font-weight: 800; letter-spacing: -1.4px; }
+  .date-badge { background: #14130F; color: #F4F1EA; font-size: 16px; font-weight: 800; letter-spacing: 1px; padding: 9px 16px; white-space: nowrap; }
+
+  .grid { flex: 1; display: grid; grid-template-columns: 1.35fr 1fr 1fr; grid-template-rows: 1.15fr 1fr 0.92fr; gap: 12px; }
+  .tile { padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+  .tile .label { font-size: 12px; font-weight: 800; letter-spacing: 1.3px; text-transform: uppercase; opacity: 0.88; }
+  .tile .num { font-size: 56px; line-height: 0.95; font-weight: 800; letter-spacing: -2px; }
+  .tile h2 { font-size: 24px; line-height: 1.1; font-weight: 800; letter-spacing: -0.4px; }
+  .tile p { font-size: 14px; line-height: 1.34; font-weight: 600; }
+
+  .t-lead { grid-row: span 2; background: #B81D24; color: #FFFBF4; }
+  .t-lead h2 { font-size: 32px; line-height: 1.07; }
+  .t-lead .num { font-size: 62px; }
+
+  .t-nigeria { background: #1B263B; color: #F8FAFC; }
+  .t-scs { background: #0E6B5E; color: #F2FBF8; }
+  .t-heat { background: #E79B1E; color: #14130F; }
+  .t-meta { background: #3D1E6D; color: #FAF5FF; }
+
+  .t-mh370 { background: #E3DCCD; color: #14130F; border-top: 6px solid #14130F; }
+  .t-iran { grid-column: span 2; background: #14130F; color: #F4F1EA; }
+  .t-iran .row { display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+
+  footer { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; color: #4A463E; border-top: 2px solid #14130F; padding-top: 7px; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <div style="font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#555045;margin-bottom:4px;">World News in Numbers</div>
+      <h1>6 DECEMBER 2026</h1>
+    </div>
+    <div class="date-badge">SUNDAY · 7 DISPATCHES</div>
+  </header>
+
+  <section class="grid">
+    <article class="tile t-lead">
+      <div>
+        <div class="label">Middle East · Gaza</div>
+        <h2 style="margin-top:8px;">Israel Says It Killed Hamas's Military Wing Chief</h2>
+      </div>
+      <div>
+        <div class="num">1.4M</div>
+        <p style="margin-top:6px;">people in flooded Gaza tent camps as winter rain swamped shelters. Israel named Nafez Sabih as the strike target; Pope Leo XIV urged aid for Gaza and an end to the Ukraine war.</p>
+      </div>
+      <svg viewBox="0 0 280 54" width="100%" height="54">
+        <path d="M12,42 L34,12 L56,42 Z M62,42 L84,12 L106,42 Z M112,42 L134,12 L156,42 Z" fill="rgba(255,255,255,0.28)"/>
+        <rect x="6" y="42" width="160" height="8" fill="#8CC5F2"/>
+        <circle cx="228" cy="26" r="18" fill="none" stroke="#FFFBF4" stroke-width="2.5" stroke-dasharray="5 3"/>
+        <line x1="205" y1="26" x2="251" y2="26" stroke="#FFFBF4" stroke-width="2"/>
+        <line x1="228" y1="3" x2="228" y2="49" stroke="#FFFBF4" stroke-width="2"/>
+      </svg>
+    </article>
+
+    <article class="tile t-nigeria">
+      <div class="label">Nigeria · Security</div>
+      <div class="num">~80</div>
+      <p>killed in armed attacks on central belt villages, local official &amp; NGO report.</p>
+    </article>
+
+    <article class="tile t-scs">
+      <div class="label">South China Sea</div>
+      <div class="num">2×</div>
+      <p>China Coast Guard water-cannon strikes on a Philippine vessel in one day, Manila says.</p>
+    </article>
+
+    <article class="tile t-heat">
+      <div class="label">China · Climate</div>
+      <div class="num">26.6°C</div>
+      <p>December heat record in Shanghai — while a snowstorm buried Beijing.</p>
+    </article>
+
+    <article class="tile t-meta">
+      <div class="label">Tech · Australia</div>
+      <div class="num">1.5M+</div>
+      <p>accounts Meta pulled in year one of Australia's under-16 social media ban.</p>
+    </article>
+
+    <article class="tile t-mh370">
+      <div class="label">Oceania · Aviation</div>
+      <h2>MH370 Search Resumes</h2>
+      <p>Families say the hunt for the missing Malaysia Airlines jet has restarted.</p>
+    </article>
+
+    <article class="tile t-iran">
+      <div class="label" style="color:#E79B1E;">Energy, Politics &amp; Sport</div>
+      <div class="row">
+        <div style="flex:1.2;">
+          <h2>Hormuz Tanker Burns; CIA Sees Zero Iran Oil Revenue</h2>
+          <p style="margin-top:4px;color:#D8D2C5;">A tanker caught fire after hitting a mine in the Strait of Hormuz as CIA chief John Ratcliffe predicted Iran will lose all oil revenue by year-end.</p>
+        </div>
+        <div style="flex:0.85;border-left:2px solid #3A3730;padding-left:14px;font-size:13.5px;line-height:1.45;color:#E8E2D5;">
+          <div>• Picasso stolen in Brazil</div>
+          <div>• F1 Abu Dhabi locked to 2040</div>
+          <div>• Bolsonaro back to house arrest</div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <span>Sources: Reuters · AP · AFP · BBC · Vatican News</span>
+    <span>make.fun Daily World News Dispatch</span>
+  </footer>
+</body>
+</html>
