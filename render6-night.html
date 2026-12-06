@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1024px; height: 1024px; overflow: hidden;
+    background: #0E1620; color: #F2F5F8; padding: 22px 26px;
+    display: flex; flex-direction: column;
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+  }
+  .rule { height: 5px; background: #E2402F; }
+  .rule.thin { height: 1px; background: #2E4256; }
+  header { padding: 11px 0 9px; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+         font-size: 12px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: #7E96AE; white-space: nowrap; }
+  .top .live { color: #E2402F; }
+  h1.masthead { font-size: 46px; line-height: 1; letter-spacing: -1px; font-weight: 800; margin-top: 6px; }
+  h1.masthead span { color: #E2402F; }
+
+  .lead { border-left: 6px solid #E2402F; padding: 4px 0 4px 16px; margin: 14px 0 0; }
+  .kicker { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #E2402F; }
+  h2 { font-size: 40px; line-height: 1.06; letter-spacing: -0.7px; font-weight: 800; margin: 7px 0 9px; }
+  .standfirst { font-family: Georgia, "Times New Roman", serif; font-size: 15.5px; line-height: 1.42; color: #C3D0DC; max-width: 940px; }
+
+  .grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; margin: 14px 0 12px; }
+  .tile { background: #16222E; border: 1px solid #2E4256; border-top: 3px solid #E2402F; padding: 11px 13px; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; overflow: hidden; }
+  .tile .tag { font-size: 11px; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; color: #7E96AE; }
+  .tile h3 { font-size: 19px; line-height: 1.12; font-weight: 800; letter-spacing: -0.2px; }
+  .tile p { font-size: 13.5px; line-height: 1.36; color: #B4C4D2; }
+  .tile .big { font-size: 34px; font-weight: 800; color: #E2402F; line-height: 1; letter-spacing: -0.8px; }
+
+  .ticker { border-top: 1px solid #2E4256; border-bottom: 1px solid #2E4256; background: #16222E; padding: 9px 12px;
+            display: flex; flex-direction: column; gap: 5px; }
+  .ticker .lab { font-size: 10.5px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: #E2402F; }
+  .ticker ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 22px; }
+  .ticker li { font-size: 12.5px; line-height: 1.32; color: #D2DEE9; }
+  .ticker li::before { content: "● "; color: #E2402F; font-size: 9px; }
+
+  footer { display: flex; justify-content: space-between; padding-top: 8px; font-size: 11.5px; font-weight: 700; color: #6C8299; }
+</style>
+</head>
+<body>
+  <div class="rule"></div>
+  <header>
+    <div class="top">
+      <span>The Night Wire · Sunday edition</span>
+      <span class="live">Late dispatch · 6 Dec 2026</span>
+      <span>World · 9 stories</span>
+    </div>
+    <h1 class="masthead">THE WORLD, <span>AFTER DARK</span> — 6 DEC 2026</h1>
+  </header>
+
+  <section class="lead">
+    <div class="kicker">Gaza · Middle East</div>
+    <h2>Israel Says It Killed Hamas's Military Wing Chief — as Winter Floods Swamp Gaza's Tent Camps</h2>
+    <p class="standfirst">The Prime Minister's Office named Nafez Sabih as the target of the strike, the day's most widely reported story. Heavy rain flooded displacement camps sheltering 1.4 million people, and Pope Leo XIV used the Vatican's Concert with the Poor to demand an urgent humanitarian response — and an end to the war in Ukraine.</p>
+  </section>
+
+  <section class="grid">
+    <div class="tile">
+      <span class="tag">Nigeria · Security</span>
+      <div class="big">~80</div>
+      <h3>Armed Attacks Hit Central Belt Villages</h3>
+      <p>An NGO and a local official put the death toll at about 80; the figure may still rise.</p>
+    </div>
+    <div class="tile">
+      <span class="tag">South China Sea</span>
+      <h3>Manila: Water Cannon Fired Twice in a Day</h3>
+      <p>The Philippines accused the China Coast Guard of targeting a Philippine vessel, twice within 24 hours.</p>
+    </div>
+    <div class="tile">
+      <span class="tag">Iran · Oil</span>
+      <h3>CIA Chief: Iran's Oil Revenue Gone by Year-End</h3>
+      <p>John Ratcliffe also said Russia is unlikely to weigh a Ukraine deal before spring. A tanker burned after a mine strike near Hormuz.</p>
+    </div>
+    <div class="tile">
+      <span class="tag">China · Climate</span>
+      <div class="big">26.6°C</div>
+      <h3>Shanghai Sets a December Record</h3>
+      <p>While Shanghai baked, a snowstorm buried Beijing — a country split between record heat and deep freeze.</p>
+    </div>
+    <div class="tile">
+      <span class="tag">Oceania · Aviation</span>
+      <h3>MH370 Search Restarts</h3>
+      <p>Families say the hunt for the missing Malaysia Airlines flight has resumed.</p>
+    </div>
+    <div class="tile">
+      <span class="tag">Tech · Society</span>
+      <div class="big">1.5M</div>
+      <h3>Meta Pulls Accounts in Australia</h3>
+      <p>1.5m+ accounts removed in year one of the under-16 social media ban; OpenAI, Anthropic and Google backed a US call to upgrade encryption.</p>
+    </div>
+  </section>
+
+  <section class="ticker">
+    <div class="lab">Also on the wire</div>
+    <ul>
+      <li>Picasso stolen from a Brazilian museum</li>
+      <li>F1 signs Abu Dhabi through 2040</li>
+      <li>Bolsonaro back to house arrest after 16 days</li>
+      <li>Trump signs landmark energy-permitting bill</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>Sources: Reuters · AP · AFP · BBC · Vatican News</span>
+    <span>make.fun Daily World News Dispatch</span>
+  </footer>
+</body>
+</html>
