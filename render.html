@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1024px;
+    height: 1024px;
+    overflow: hidden;
+    background: #F6F1E7;
+    color: #161513;
+    font-family: "Georgia", "Times New Roman", serif;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .masthead {
+    border-top: 5px solid #161513;
+    border-bottom: 2px solid #161513;
+    padding: 10px 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .meta-row {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #4A463E;
+  }
+  .meta-row .date-pill {
+    background: #B91C1C;
+    color: #FFFDF8;
+    padding: 2px 10px;
+    border-radius: 2px;
+  }
+  .title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+  h1 {
+    font-size: 54px;
+    letter-spacing: -1.2px;
+    line-height: 1;
+    font-weight: 800;
+  }
+  .subtitle {
+    font-family: "Liberation Sans", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #575248;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 16px;
+    flex: 1;
+    margin: 14px 0;
+  }
+
+  .card {
+    background: #FFFDF8;
+    border: 1.5px solid #D5CCB9;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card.lead {
+    grid-row: span 2;
+    border-top: 4px solid #B91C1C;
+    justify-content: space-between;
+  }
+  .kicker {
+    font-family: "Liberation Sans", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #B91C1C;
+    display: flex;
+    justify-content: space-between;
+  }
+  .kicker.blue { color: #1D4ED8; }
+  .kicker.green { color: #15803D; }
+  .kicker.amber { color: #B45309; }
+  .kicker.slate { color: #334155; }
+
+  .lead h2 {
+    font-size: 30px;
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+  }
+  .lead p {
+    font-family: "Liberation Sans", Arial, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.4;
+    color: #2D2A25;
+  }
+
+  .card h3 {
+    font-size: 20px;
+    line-height: 1.18;
+    font-weight: 700;
+  }
+  .card p {
+    font-family: "Liberation Sans", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.38;
+    color: #36322B;
+  }
+
+  .illustration {
+    width: 100%;
+    border: 1px solid #E3DAC8;
+    background: #F3ECE0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .brief-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    border-top: 2px solid #161513;
+    padding-top: 12px;
+  }
+  .brief {
+    background: #EFE8DA;
+    border-left: 3.5px solid #161513;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .brief .tag {
+    font-family: "Liberation Sans", Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #5C5549;
+  }
+  .brief h4 {
+    font-size: 16px;
+    line-height: 1.18;
+    font-weight: 700;
+  }
+  .brief p {
+    font-family: "Liberation Sans", Arial, sans-serif;
+    font-size: 12.5px;
+    line-height: 1.32;
+    color: #3A352E;
+  }
+
+  .footer {
+    border-top: 1.5px solid #161513;
+    padding-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Liberation Sans", Arial, sans-serif;
+    font-size: 12px;
+    color: #575248;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="meta-row">
+      <span>Global Visual Dispatch · Edition 5 Dec 2026</span>
+      <span class="date-pill">SATURDAY, 5 DECEMBER 2026</span>
+      <span>World · Conflict · Tech · Markets · Sport</span>
+    </div>
+    <div class="title-row">
+      <h1>THE WORLD ON 5 DEC 2026</h1>
+      <span class="subtitle">Six continents · Verified dispatches</span>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- LEAD: MIDDLE EAST / STRAIT OF HORMUZ & RIYADH -->
+    <article class="card lead">
+      <div>
+        <div class="kicker"><span>Middle East · Crisis</span><span>Strait of Hormuz / Riyadh</span></div>
+        <h2 style="margin-top:6px;">Hormuz Tensions Escalate as US F-16 Pilot Rescued &amp; Riyadh Intercepts Missile</h2>
+      </div>
+
+      <div class="illustration" style="height:220px;">
+        <svg viewBox="0 0 520 210" width="100%" height="100%">
+          <!-- Sea & Land map schematic -->
+          <rect width="520" height="210" fill="#E8E2D4"/>
+          <path d="M0,0 L520,0 L520,80 C430,95 380,65 310,92 C250,115 210,70 120,85 L0,75 Z" fill="#D5C8AE"/>
+          <path d="M0,155 C90,140 160,165 240,145 C320,125 390,155 520,135 L520,210 L0,210 Z" fill="#D5C8AE"/>
+          <!-- Strait water -->
+          <path d="M0,75 L120,85 C210,70 250,115 310,92 C380,65 430,95 520,80 L520,135 C390,155 320,125 240,145 C160,165 90,140 0,155 Z" fill="#BBD5E8"/>
+          <!-- Tanker silhouettes -->
+          <g transform="translate(155,108)">
+            <rect x="0" y="6" width="44" height="10" rx="2" fill="#334155"/>
+            <rect x="30" y="0" width="10" height="6" fill="#475569"/>
+            <circle cx="15" cy="4" r="9" fill="#EA580C" opacity="0.85"/>
+            <circle cx="15" cy="4" r="4" fill="#FDE047"/>
+          </g>
+          <g transform="translate(275,98)">
+            <rect x="0" y="6" width="46" height="10" rx="2" fill="#334155"/>
+            <rect x="32" y="0" width="10" height="6" fill="#475569"/>
+          </g>
+          <!-- Jet & parachute icon -->
+          <path d="M380,46 L402,52 L386,60 Z" fill="#1E293B"/>
+          <path d="M352,48 Q365,30 378,48 Z" fill="#B91C1C"/>
+          <line x1="365" y1="48" x2="365" y2="62" stroke="#1E293B" stroke-width="1.5"/>
+          <!-- Radar arc -->
+          <path d="M85,180 A45,45 0 0,1 145,180" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="4 3"/>
+          <line x1="115" y1="180" x2="145" y2="148" stroke="#B91C1C" stroke-width="2"/>
+          <circle cx="115" cy="180" r="4" fill="#B91C1C"/>
+          <!-- Labels -->
+          <text x="16" y="26" font-family="Liberation Sans, Arial" font-size="12" font-weight="700" fill="#4A4235">IRAN COAST</text>
+          <text x="16" y="195" font-family="Liberation Sans, Arial" font-size="12" font-weight="700" fill="#4A4235">ARABIAN PENINSULA</text>
+          <text x="200" y="133" font-family="Liberation Sans, Arial" font-size="12" font-weight="800" fill="#0F3A5E">STRAIT OF HORMUZ</text>
+          <text x="345" y="28" font-family="Liberation Sans, Arial" font-size="11" font-weight="700" fill="#B91C1C">US F-16 PILOT RESCUED</text>
+          <text x="15" y="172" font-family="Liberation Sans, Arial" font-size="11" font-weight="700" fill="#B91C1C">RIYADH INTERCEPT</text>
+        </svg>
+      </div>
+
+      <p><strong>Strait of Hormuz:</strong> A US F-16 went down near the strait; the pilot was rescued in good condition as Iran claimed 5 tankers exploded.</p>
+      <p><strong>Saudi Arabia &amp; Doha Forum:</strong> Saudi defenses intercepted a Houthi ballistic missile aimed toward Riyadh, while world leaders at the Doha Forum warned the US-Iran conflict could spiral out of control.</p>
+      <p><strong>Gaza:</strong> Heavy winter rain flooded 12 displacement tent camps sheltering 1.4M people.</p>
+    </article>
+
+    <!-- TOP RIGHT: ASIA / PAKISTAN & CHINA -->
+    <article class="card" style="border-top: 4px solid #1D4ED8;">
+      <div class="kicker blue"><span>Asia · Security &amp; Space</span><span>Pakistan / China</span></div>
+      <h3>Reko Diq Mine Siege Ends With 8 Hostages Killed; China's Tianwen-2 Samples Asteroid</h3>
+      <div style="display:flex; gap:12px; align-items:center;">
+        <svg viewBox="0 0 110 90" width="110" height="90" style="flex-shrink:0; background:#EFF6FF; border:1px solid #BFDBFE;">
+          <!-- Asteroid + probe -->
+          <ellipse cx="38" cy="54" rx="24" ry="16" fill="#94A3B8" stroke="#475569" stroke-width="2"/>
+          <circle cx="30" cy="50" r="4" fill="#64748B"/>
+          <circle cx="46" cy="58" r="3" fill="#64748B"/>
+          <rect x="64" y="18" width="18" height="12" fill="#1D4ED8"/>
+          <rect x="50" y="21" width="14" height="6" fill="#60A5FA"/>
+          <rect x="82" y="21" width="14" height="6" fill="#60A5FA"/>
+          <line x1="70" y1="30" x2="48" y2="44" stroke="#EA580C" stroke-width="2" stroke-dasharray="3 2"/>
+        </svg>
+        <p><strong>Pakistan:</strong> Security forces ended a separatist raid on Barrick's Reko Diq copper-gold mine in Balochistan; 8 hostages (3 foreigners, 5 Pakistanis) and 7 attackers died.<br/><strong>China:</strong> Highway tunnel truck fire in Fujian killed 26; Tianwen-2 probe collected samples from near-Earth asteroid 2016 HO3.</p>
+      </div>
+    </article>
+
+    <!-- BOTTOM RIGHT: EUROPE & AMERICAS -->
+    <article class="card" style="border-top: 4px solid #15803D;">
+      <div class="kicker green"><span>Europe &amp; Americas</span><span>Ukraine / USA</span></div>
+      <h3>Ukraine Strikes Hit Kaniv Dam; Fort Hood Shooter Executed by Firing Squad</h3>
+      <div style="display:flex; gap:12px; align-items:center;">
+        <svg viewBox="0 0 110 90" width="110" height="90" style="flex-shrink:0; background:#F0FDF4; border:1px solid #BBF7D0;">
+          <!-- Power grid / dam icon -->
+          <polygon points="15,72 30,24 55,24 70,72" fill="#64748B"/>
+          <path d="M70,48 L100,48 L100,72 L70,72 Z" fill="#93C5FD"/>
+          <polygon points="42,16 32,40 44,40 36,60 54,34 42,34" fill="#EAB308"/>
+        </svg>
+        <p><strong>Ukraine:</strong> Overnight barrage of 123 Russian drones &amp; 25 missiles killed at least 12, hit the Kaniv Dnipro dam, and cut power; UK's MI6 chief warned of AI-driven cyber threats.<br/><strong>USA:</strong> Ex-Maj. Nidal Hasan was executed by firing squad in Texas for the 2009 Fort Hood attack; Sen. Chuck Schumer announced he won't seek re-election in 2028.</p>
+      </div>
+    </article>
+  </main>
+
+  <section class="brief-strip">
+    <div class="brief" style="border-color:#B45309;">
+      <span class="tag">Africa · Democracy</span>
+      <h4>Gambia Votes With Marbles</h4>
+      <p>Gambians cast glass marbles into metal drums in presidential election as Adama Barrow seeks a 3rd term.</p>
+    </div>
+    <div class="brief" style="border-color:#1D4ED8;">
+      <span class="tag">Economy &amp; Tech</span>
+      <h4>World Bank &amp; Crypto Drop</h4>
+      <p>World Bank targets $100B fund for poorest nations; Google &amp; Mozilla drop crypto standard after US warning.</p>
+    </div>
+    <div class="brief" style="border-color:#0F766E;">
+      <span class="tag">Science &amp; Nature</span>
+      <h4>Shiveluch Erupts; MIT Lithium</h4>
+      <p>Kamchatka's Shiveluch volcano erupts; MIT extracts 95%+ lithium across 17 rock types.</p>
+    </div>
+    <div class="brief" style="border-color:#7E22CE;">
+      <span class="tag">Global Sport</span>
+      <h4>Hadjar Pole; Chelsea 3-0</h4>
+      <p>Isack Hadjar takes first F1 pole in Abu Dhabi finale; Chelsea beat 10-man Liverpool 3-0; Kopylov tops Adesanya.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>Sources: Reuters · AP · BBC · Al Jazeera · CGTN — Events of Saturday, 5 December 2026</span>
+    <span>make.fun Daily World News Dispatch</span>
+  </footer>
+</body>
+</html>
