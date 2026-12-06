@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1024px; height: 1024px; overflow: hidden;
+    background: #F7F4EC; color: #14130F;
+    font-family: "Georgia", "Times New Roman", serif;
+    padding: 24px 28px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .sans { font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; }
+
+  header.masthead { border-top: 6px solid #14130F; border-bottom: 2px solid #14130F; padding: 9px 0 11px; }
+  .meta-row {
+    display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    font-family: "Liberation Sans", Arial, sans-serif; font-size: 11.5px; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase; color: #4C4740; white-space: nowrap;
+  }
+  .date-pill { background: #0F2C4A; color: #FFFDF8; padding: 3px 11px; border-radius: 2px; }
+  .title-row { display: flex; align-items: baseline; justify-content: space-between; margin-top: 7px; }
+  h1 { font-size: 50px; line-height: 1; letter-spacing: -1.1px; font-weight: 800; }
+  .subtitle { font-family: "Liberation Sans", Arial, sans-serif; font-size: 14px; font-weight: 600; color: #5A544A; }
+
+  main { flex: 1; display: grid; grid-template-columns: 1.28fr 1fr; grid-template-rows: auto auto; gap: 14px; margin: 13px 0; }
+
+  .card { background: #FFFDF8; border: 1.5px solid #D3CAB6; padding: 13px 15px; display: flex; flex-direction: column; gap: 7px; }
+  .card.lead { grid-row: span 2; border-top: 5px solid #0F2C4A; justify-content: space-between; }
+  .kicker {
+    font-family: "Liberation Sans", Arial, sans-serif; font-size: 11.5px; font-weight: 800;
+    letter-spacing: 1.1px; text-transform: uppercase; color: #0F2C4A;
+    display: flex; justify-content: space-between; gap: 10px;
+  }
+  .k-red { color: #A31414; } .k-teal { color: #0F6E5C; } .k-plum { color: #6B1F6B; } .k-ochre { color: #9A5B06; }
+  .lead h2 { font-size: 29px; line-height: 1.1; font-weight: 800; letter-spacing: -0.4px; }
+  .card h3 { font-size: 19px; line-height: 1.16; font-weight: 700; }
+  .card p { font-family: "Liberation Sans", Arial, sans-serif; font-size: 13.5px; line-height: 1.36; color: #34302A; }
+  .lead p { font-family: "Liberation Sans", Arial, sans-serif; font-size: 15px; line-height: 1.4; color: #2B2822; }
+  .illus { width: 100%; border: 1px solid #E2D9C6; background: #F2ECE0; }
+
+  .strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; border-top: 2px solid #14130F; padding-top: 11px; }
+  .brief { background: #EFE9DC; border-left: 4px solid #14130F; padding: 9px 11px; display: flex; flex-direction: column; gap: 3px; }
+  .brief .tag { font-family: "Liberation Sans", Arial, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; color: #5E574A; }
+  .brief h4 { font-size: 16.5px; line-height: 1.14; font-weight: 700; }
+  .brief p { font-family: "Liberation Sans", Arial, sans-serif; font-size: 12.8px; line-height: 1.3; color: #38332C; }
+
+  footer { border-top: 1.5px solid #14130F; padding-top: 7px; display: flex; justify-content: space-between;
+           font-family: "Liberation Sans", Arial, sans-serif; font-size: 12.2px; font-weight: 600; color: #55503F; }
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="meta-row">
+      <span>Global Visual Dispatch · Edition 6 Dec 2026</span>
+      <span class="date-pill">SUNDAY, 6 DECEMBER 2026</span>
+      <span>Conflict · Politics · Climate · Tech · Sport</span>
+    </div>
+    <div class="title-row">
+      <h1>THE WORLD ON 6 DEC 2026</h1>
+      <span class="subtitle">Seven continents · Verified dispatches</span>
+    </div>
+  </header>
+
+  <main>
+    <article class="card lead">
+      <div>
+        <div class="kicker k-red"><span>Middle East · Conflict</span><span>Gaza Strip</span></div>
+        <h2 style="margin-top:6px;">Israel Says It Killed Hamas Military Wing Chief as Gaza Floods Bring a New Crisis</h2>
+      </div>
+
+      <div class="illus" style="height:198px;">
+        <svg viewBox="0 0 520 195" width="100%" height="100%">
+          <rect width="520" height="195" fill="#E9E3D5"/>
+          <!-- Gaza coastline schematic -->
+          <path d="M0,26 L64,26 C78,72 74,124 58,172 L0,172 Z" fill="#B9D3E6"/>
+          <path d="M64,26 L520,26 L520,172 L58,172 C74,124 78,72 64,26 Z" fill="#D8CBAD"/>
+          <text x="8" y="46" font-family="Liberation Sans, Arial" font-size="11" font-weight="700" fill="#0F3A5E" transform="rotate(90 8 46)">MEDITERRANEAN</text>
+          <!-- Target marker -->
+          <g transform="translate(300,74)">
+            <circle r="17" fill="none" stroke="#A31414" stroke-width="3"/>
+            <circle r="30" fill="none" stroke="#A31414" stroke-width="1.6" stroke-dasharray="5 4"/>
+            <line x1="-23" y1="0" x2="23" y2="0" stroke="#A31414" stroke-width="2"/>
+            <line x1="0" y1="-23" x2="0" y2="23" stroke="#A31414" stroke-width="2"/>
+          </g>
+          <text x="266" y="126" font-family="Liberation Sans, Arial" font-size="11.5" font-weight="800" fill="#A31414">STRIKE ON HAMAS COMMANDER</text>
+          <!-- Flood water over tent camps -->
+          <g transform="translate(150,132)">
+            <path d="M0,26 Q10,6 20,26 Z" fill="#7C6E55"/><path d="M22,26 Q32,6 42,26 Z" fill="#7C6E55"/>
+            <path d="M44,26 Q54,6 64,26 Z" fill="#7C6E55"/>
+            <rect x="-4" y="26" width="74" height="10" fill="#4E8FC4"/>
+          </g>
+          <text x="146" y="184" font-family="Liberation Sans, Arial" font-size="11" font-weight="700" fill="#0F3A5E">FLOODED TENT CAMPS · 1.4M SHELTERING</text>
+          <!-- Pope / appeal icon -->
+          <g transform="translate(420,52)">
+            <rect x="0" y="0" width="4" height="34" fill="#8A7A5C"/><rect x="-7" y="8" width="18" height="4" fill="#8A7A5C"/>
+            <circle cx="2" cy="-4" r="5" fill="#F3D9A4" stroke="#8A7A5C" stroke-width="1.5"/>
+          </g>
+          <text x="382" y="104" font-family="Liberation Sans, Arial" font-size="11" font-weight="700" fill="#0F3A5E">POPE URGES AID</text>
+        </svg>
+      </div>
+
+      <p><strong>Gaza:</strong> Israel's Prime Minister's Office said a strike killed Nafez Sabih, head of Hamas's military wing — the day's most widely covered story. Heavy winter rain flooded displacement camps sheltering 1.4 million people.</p>
+      <p><strong>Vatican &amp; appeals:</strong> Pope Leo XIV called for an urgent humanitarian response to the Gaza floods and for an end to the war in Ukraine, at the annual Concert with the Poor.</p>
+      <p><strong>Iran &amp; Hormuz:</strong> CIA director John Ratcliffe said Iran would lose all its oil revenue by year's end and that Russia is unlikely to weigh a Ukraine deal before spring; an oil tanker caught fire after hitting a mine in the strait.</p>
+    </article>
+
+    <article class="card" style="border-top: 5px solid #A31414;">
+      <div class="kicker k-red"><span>Africa · Security</span><span>Nigeria</span></div>
+      <h3>Armed Attacks in Central Nigeria Reportedly Kill About 80</h3>
+      <div style="display:flex; gap:11px; align-items:center;">
+        <svg viewBox="0 0 96 74" width="96" height="74" style="flex-shrink:0; background:#FDF2F2; border:1px solid #F3C9C9;">
+          <rect x="6" y="40" width="34" height="26" fill="#8A7A5C"/>
+          <polygon points="23,24 40,40 6,40" fill="#A31414"/>
+          <circle cx="62" cy="26" r="9" fill="#A31414" opacity="0.75"/>
+          <circle cx="62" cy="26" r="16" fill="none" stroke="#A31414" stroke-width="2" stroke-dasharray="4 3"/>
+          <rect x="56" y="46" width="30" height="20" fill="#B9B09A"/>
+        </svg>
+        <p>An NGO and a local official put the death toll from attacks on villages in Nigeria's central belt at about 80, a figure that may still change.</p>
+      </div>
+    </article>
+
+    <article class="card" style="border-top: 5px solid #0F6E5C;">
+      <div class="kicker k-teal"><span>Asia · Politics &amp; Climate</span><span>South China Sea / China</span></div>
+      <h3>Manila Says China Fired Water Cannon Twice in a Day; Shanghai Sets December Heat Record</h3>
+      <div style="display:flex; gap:11px; align-items:center;">
+        <svg viewBox="0 0 96 74" width="96" height="74" style="flex-shrink:0; background:#F0FAF7; border:1px solid #BFE4DA;">
+          <rect x="0" y="42" width="96" height="32" fill="#BBD5E6"/>
+          <rect x="10" y="30" width="34" height="12" rx="2" fill="#334155"/>
+          <path d="M46,34 L68,26 L68,42 L46,42 Z" fill="#60A5FA"/>
+          <path d="M68,34 L92,24 M68,38 L94,34 M68,30 L90,20" stroke="#0F6E5C" stroke-width="2.4"/>
+        </svg>
+        <p><strong>Philippines:</strong> Manila accused the China Coast Guard of using water cannon against a Philippine vessel in the South China Sea, saying it happened twice in one day.<br/><strong>Climate:</strong> Shanghai hit a December record 26.6&nbsp;°C while a snowstorm buried Beijing — a split screen of China's weather.</p>
+      </div>
+    </article>
+  </main>
+
+  <section class="strip">
+    <div class="brief" style="border-color:#9A5B06;">
+      <span class="tag">Oceania · Aviation</span>
+      <h4>MH370 Search Resumes</h4>
+      <p>Families say the search for the long-missing Malaysia Airlines flight has restarted.</p>
+    </div>
+    <div class="brief" style="border-color:#6B1F6B;">
+      <span class="tag">Tech &amp; Society</span>
+      <h4>1.5M Accounts Removed</h4>
+      <p>Meta says it pulled 1.5m+ accounts in year one of Australia's under-16 social media ban; OpenAI, Anthropic and Google backed a US call to upgrade encryption.</p>
+    </div>
+    <div class="brief" style="border-color:#0F2C4A;">
+      <span class="tag">Americas · Politics</span>
+      <h4>Pentagon Boost &amp; Bolsonaro Out</h4>
+      <p>The US defence chief pressed Congress for a $1.5&nbsp;trillion Pentagon budget; Bolsonaro left hospital after 16 days back to house arrest.</p>
+    </div>
+    <div class="brief" style="border-color:#A31414;">
+      <span class="tag">Culture &amp; Sport</span>
+      <h4>Picasso Stolen · F1 to 2040</h4>
+      <p>A Picasso vanished from a Brazilian museum; F1 signed a 10-year Abu Dhabi extension through 2040; Le Pen met Meloni in Rome.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Sources: Reuters · AP · AFP · BBC · Vatican News — Events of Sunday, 6 December 2026</span>
+    <span>make.fun Daily World News Dispatch</span>
+  </footer>
+</body>
+</html>
