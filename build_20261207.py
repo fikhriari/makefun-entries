@@ -238,12 +238,14 @@ def lead_html(d, i):
 
 
 def tile_html(d, i):
+    why = f'<span class="why">{d["why"]}</span>' if d.get("why") else ""
     return (
         f'<article class="tile" style="--accent:{d["accent"]}">'
         f'<div class="band"><svg viewBox="0 0 360 76" preserveAspectRatio="none">{S[d["scene"]]}</svg>'
         f'<span class="no">{i:02d}</span><span class="chip">{d["chip"]}</span></div>'
         f'<div class="body"><span class="kicker">{d["kicker"]}</span>'
         f'<h3>{d["hl"]}</h3><p>{d["dek"]}</p>'
+        f'{why}'
         f'<span class="meta">{d["t"]} UTC &middot; {d["conf"]} &middot; {d["n"]} outlets</span></div></article>')
 
 
@@ -312,8 +314,8 @@ h1 b{color:#E0B84A;font-weight:700;font-style:italic}
   gap:6px;padding:7px 18px 0}
 .tile{grid-column:span 3;background:#fff;border:1px solid #D8D4C8;display:flex;flex-direction:column;overflow:hidden}
 .tile.lead{grid-column:span 5}
-.band{height:52px;background:var(--accent);position:relative;overflow:hidden;flex:none}
-.tile.lead .band{height:60px}
+.band{height:56px;background:var(--accent);position:relative;overflow:hidden;flex:none}
+.tile.lead .band{height:64px}
 .band svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .band .no{position:absolute;top:3px;left:5px;color:#fff;background:rgba(0,0,0,0.42);
   font-size:9.6px;letter-spacing:1px;padding:0 4px;z-index:2}
@@ -321,10 +323,10 @@ h1 b{color:#E0B84A;font-weight:700;font-style:italic}
   font-size:8.2px;letter-spacing:1.2px;text-transform:uppercase;padding:0 4px;z-index:2}
 .body{padding:4px 6px 5px;display:flex;flex-direction:column;gap:2px;flex:1}
 .kicker{font-size:8.6px;font-weight:700;text-transform:uppercase;letter-spacing:0.9px;color:var(--accent)}
-.tile h3{font-size:11.6px;line-height:1.13;font-weight:700;letter-spacing:-0.1px}
-.tile.lead h3{font-size:15.4px;line-height:1.1}
-.tile p{font-size:9.1px;line-height:1.24;color:#4A4A4A}
-.tile.lead p{font-size:10.2px}
+.tile h3{font-size:12.4px;line-height:1.14;font-weight:700;letter-spacing:-0.1px}
+.tile.lead h3{font-size:16px;line-height:1.1}
+.tile p{font-size:9.5px;line-height:1.26;color:#4A4A4A}
+.tile.lead p{font-size:10.4px}
 .why{font-size:8.8px;line-height:1.2;color:#101F45;font-style:italic}
 .meta{margin-top:auto;font-size:8.2px;letter-spacing:0.7px;text-transform:uppercase;color:#8A8A8A}
 .bottom{display:flex;gap:14px;padding:6px 18px 0;border-top:1px solid #D8D4C8;margin:6px 18px 0;
@@ -333,7 +335,9 @@ h1 b{color:#E0B84A;font-weight:700;font-style:italic}
 .also h4,.map h4{font-weight:700;font-size:10.4px;text-transform:uppercase;letter-spacing:1.4px;
   color:#D62828;margin-bottom:2px}
 .also ul{list-style:none;columns:3;column-gap:12px}
-.also li{font-size:9.2px;line-height:1.26;color:#2A2A2A;display:flex;gap:4px;margin-bottom:1.5px;break-inside:avoid}
+.also li{font-size:9.2px;line-height:1.26;color:#2A2A2A;display:flex;gap:4px;margin-bottom:1.5px;break-inside:avoid;
+  min-width:0;overflow-wrap:anywhere}
+.also li>*:last-child{min-width:0}
 .also .t{font-size:8.4px;color:#8A8A8A;flex:none}
 .map{width:300px}
 .map svg{width:300px;height:118px;overflow:hidden}
