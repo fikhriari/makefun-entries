@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202",
+  "phase": "dev",
+  "bundle_sha256": "ba867b56d096528a5f55891b25bf9c5df228b9302cce310d8ac1367bb24b5789",
+  "dataset_sha256": null,
+  "harness_version": "harness@d63320ec1eae436414e5f60bc28d6580ae1ae469531f54552ab2584b73e3b89f node v26.13.1",
+  "scorer_version": "scorer@395e99b9805b48cadb059c4b73d55139e829372b22bc169e2d97dcee2b146e58 program@cdad40172bc7561d79a73199caac3e49543709217e3852c95bdb9aa077b72503",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "96574b7e636010695ce0ed499aa753c891ddf0e36c71ab6b67dcb4f292222e2a",
+      "size": 82962
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "600110e4f0923cdd2c7edff9c1e52db30ce14d295cf450a7faf8c59568d2d4ef",
+      "size": 18575660
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "c7ee7ccb7ceb08b7aa63728035da0958932147f01153216810ac870ffbdd2bab",
+      "size": 29423
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "75bbc546f2ed15d4ceec26c8275a759bd2b32541fea1df6b7408e60f6911fb57",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "71b7c71a218083b496ab9b9b759e166a41190431451f5030d6dc7e28193d735e",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "c48d0a083b8aaddde4077c7731b373c5d4428a71470d0159ec4cd14c50aec76c",
+      "size": 3465796
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "9a6adb1526c6efc257dc24849e55ebafa2eabfc5e4434d190db009a03b8b34ef",
+      "size": 85
+    }
+  ]
+}
