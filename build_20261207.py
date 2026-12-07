@@ -286,11 +286,12 @@ HTML = """<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><style>
 body{width:1024px;height:1024px;overflow:hidden;background:#FFFDF6;color:#141414;
   font-family:"Liberation Serif","Times New Roman",Georgia,serif;display:flex;flex-direction:column}
 .mast{background:#101F45;color:#F3E7C6;padding:9px 18px 8px}
-.mast .rule{display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:2px;
-  text-transform:uppercase;color:#C9BFA0}
-h1{font-weight:700;font-size:43px;line-height:0.92;letter-spacing:-1px;-webkit-text-stroke:0.6px #FFFDF6;
+.mast .rule{display:flex;justify-content:space-between;gap:10px;font-size:10.2px;letter-spacing:1.3px;
+  text-transform:uppercase;color:#C9BFA0;white-space:nowrap}
+.mast .rule span:nth-child(2){flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis}
+h1{font-weight:700;font-size:43px;line-height:0.92;letter-spacing:-0.5px;-webkit-text-stroke:0.6px #FFFDF6;
   text-transform:uppercase;margin-top:2px;color:#FFFDF6}
-h1 b{color:#E0B84A;font-weight:700;font-style:italic}
+h1 b{color:#E0B84A;font-weight:700;font-style:italic;margin-left:5px}
 .mast .sub{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-top:3px}
 .mast p{font-size:11.2px;line-height:1.32;color:#D9CFB3;max-width:700px}
 .stories{background:#E0B84A;color:#101F45;font-size:10px;text-transform:uppercase;letter-spacing:1.6px;
@@ -347,7 +348,7 @@ footer{display:flex;justify-content:space-between;gap:14px;background:#101F45;co
 footer b{color:#E0B84A;font-weight:700}
 </style></head><body>
 <div class="mast">
-  <div class="rule"><span>The World In One Day</span><span>__DATE__ &middot; all times UTC &middot; every tile dated and sourced</span><span>__DISPATCH__</span></div>
+  <div class="rule"><span>The World In One Day</span><span>__DATE__ &middot; all times UTC &middot; dated and sourced</span><span>__DISPATCH__</span></div>
   <div class="sub">
     <div><h1>Monday 7 December <b>2026</b></h1><p>__INTRO__</p></div>
     <div class="stories"><b>35</b>dated stories</div>

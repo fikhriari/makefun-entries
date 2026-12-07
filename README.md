@@ -18,7 +18,7 @@ A 1024x1024 card front page for Monday, 7 December 2026: thirteen illustrated st
 [![rank](https://make.fun/badge/news-image-20261206/fikhriari/makefun-entries/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/fikhriari/makefun-entries/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-A 1024x1024 broadsheet infographic summing up the world's news of Sunday, 6 December 2026: the strike that killed Hamas's military wing chief and the Gaza floods, Nigeria's attacks, the South China Sea water-cannon row, Shanghai's record December heat beside Beijing's snowstorm, the resumed MH370 search, and more. Layout source: `render6.html`.
+A 1024x1024 illustrated card front page for Sunday, 6 December 2026: nine drawn scene cards plus a one-line tail of the remaining dispatches (29 dated stories in all), a UTC stamp rail and a numbered pin map — the strike that killed Hamas's military wing chief and the Gaza floods, Nigeria's attacks, the South China Sea water-cannon row, Shanghai's record December heat beside Beijing's snowstorm, the resumed MH370 search, and more. Layout source: `render6-cards.html`.
 
 ## news-image-20261205 — Sum up 5 December's world news in one image
 
