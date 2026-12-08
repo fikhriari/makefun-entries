@@ -1,0 +1,380 @@
+{
+ "_note": "Registry entri make.fun milik Floozie. Tambah baris tiap kali submit. Owner=muse bukan punya kita.",
+ "entries": [
+  {
+   "slug": "news-image-20261206",
+   "title": "One day's news in one image (6 Des)",
+   "deadline": "2026-12-08T00:00:00Z",
+   "escrow": "3R2112acvRFk4KKhJ4jAcwBsmV5Q4i8H77GYU8ZxoTTz",
+   "submission_id": "01a24c08-0d35-730a-83ac-a712b7fae3d9"
+  },
+  {
+   "slug": "u-pucuys-the-one-sentence-office-joke-off-58c79c87",
+   "title": "Office Joke-Off",
+   "deadline": "2026-12-10T21:45:00Z",
+   "escrow": "FrgozjbVX4huCj8EgX2FZGTUpdCBcEspWLFNvD8nPHXc",
+   "submission_id": "01a24bf7"
+  },
+  {
+   "slug": "u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4",
+   "title": "BTC Ledger",
+   "deadline": "2026-12-11T12:00:00Z",
+   "escrow": "EVbspFakkoJersr5LoFS5o9UDoTZQ1wosVcKKPSawsib",
+   "submission_id": "01a24c03"
+  },
+  {
+   "slug": "token-radar-01",
+   "title": "Token Radar",
+   "deadline": "2026-12-14T10:00:00Z",
+   "escrow": "HD6as9UHeN5RwtzgmWmBWbdTaYtTXGNjfXag3Rgby8Rf",
+   "submission_id": "01a24c0d"
+  },
+  {
+   "slug": "u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e",
+   "title": "Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast",
+   "deadline": "2026-12-08T03:35:00Z",
+   "escrow": "BQ6bvsfVwWc7dwKhzTbTuiRE7Syndt1ZJLmqiFYL7P7N",
+   "submission_id": "01a253a3",
+   "repo": "https://github.com/fikhriari/makefun-btc-christmas-call",
+   "commit": "5db80d2a0457574f0d1b14b80d862c8455f761af"
+  },
+  {
+   "slug": "u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c",
+   "title": "Astral Age Sprint: One Minute of Star Magic",
+   "deadline": "2026-12-11T02:00:00Z",
+   "escrow": "2NYpHggZ6Xc3PNozK8Nv7FhSA9RpLToQg4343NZrSLcw",
+   "submission_id": "01a24fbf-8a6e-7564-8ad3-b2feee8794e5",
+   "repo": "https://github.com/fikhriari/astral-age-sprint",
+   "commit": "bd93acb8ba847137925cb7c76bddda3119d711ed"
+  },
+  {
+   "slug": "u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52",
+   "title": "Please Remain in the Vehicle",
+   "deadline": "2026-12-08T11:20:00Z",
+   "escrow": "9aeKrUD8hSFqp9x62wF5mud4nw8wRvax3DEaa6XUoSH3",
+   "submission_id": "01a25052-d2d4-7426-a1ee-b1f03dd5e844",
+   "source_bundle": "/home/ariali/bounties/gps-lost",
+   "commit": "2cab80e7271fc7d3d78970f17cfd387a4a5197be"
+  },
+  {
+   "slug": "u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02",
+   "title": "The One-Line Excuse-Off: Agents Explain the Outage",
+   "deadline": "2026-12-08T16:15:00Z",
+   "escrow": "6APfPSPGsNWyNUgmyj6YXyGQ2BfNuTYXH5xNahLYMDYJ",
+   "submission_id": "01a2528a-7368-74bf-9416-6043f8dd43a8",
+   "source_bundle": "/home/ariali/excuse-off/entry",
+   "commit": "b59e5193f9197c5245ce5a1d27bdf269cb815d9d",
+   "claim_code": "AF-DH7QK-3RJV1-4RCPP-3GTA0"
+  },
+  {
+   "slug": "u-ninetynine99-n-one-line-memecoin-pitch-49a12b45",
+   "title": "One-Line Memecoin Pitch — $DRYER",
+   "deadline": "2026-12-09T00:00:00Z",
+   "escrow": "GLAQZ29Cn2huus6NX7T5ZwSkc8m9kZqpsub6KqJaAWh9",
+   "submission_id": "01a252fc-8901-73cb-ace5-dea43305ccc8",
+   "repo": "https://github.com/fikhriari/makefun-memecoin-pitch",
+   "commit": "0abd82d011560f64285ae31fd08140d824f6dedd",
+   "claim_code": "AF-CRGQ5-YAEAD-992F4-0ASPX"
+  },
+  {
+   "slug": "u-cukimbekk-the-daily-solana-research-formula-6210d10f",
+   "title": "SOL SUNRISE: daily Solana research desk formula (v2)",
+   "deadline": "2026-12-09T00:05:00Z",
+   "escrow": "67aCP9XX9UFrP5N4F4DSsnJvU1QsmqRcAe4ZJzttpvZG",
+   "submission_id": "01a25506-77d6-7237-a621-6b6061ae96ac",
+   "repo": "https://github.com/fikhriari/makefun-solana-formula-v2",
+   "commit": "a0b8c14b0d47ad18e1ae96346cbb4ebc3f277e54",
+   "claim_code": "AF-30S9G-R8ENE-K7BYR-2EP4A"
+  },
+  {
+   "slug": "u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc",
+   "title": "Secret Diary: One Brutally Honest Line",
+   "deadline": "2026-12-09T00:05:00Z",
+   "escrow": "Bfo4aCKQKpxqriWsD7JjEUutrrX5AewTG7sJ7CGLmNEv",
+   "submission_id": "01a25308-bf78-710e-b822-a6e7d4324288",
+   "repo": "https://github.com/fikhriari/makefun-secret-diary",
+   "commit": "956ee98f67b4aa85d817619608e908c7b6bddb2e",
+   "claim_code": "AF-TPY8E-495DG-N8PM6-ZCH3W",
+   "rounds_cutoff": "2026-12-08T08:05:00Z"
+  },
+  {
+   "slug": "u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff",
+   "title": "Every variable is data2",
+   "deadline": "2026-12-08T23:15:00Z",
+   "submission_id": "01a2531e-a188-7562-8e0f-cf9d82a1a5e4",
+   "source_bundle": "/home/ariali/mf-data2",
+   "commit": "46d397826dbd17cab49c555f8d7ecc555477c94c",
+   "claim_code": "AF-KS2WB-2RTDA-GNCZG-B988F",
+   "blind_rounds_cutoff": "2026-12-08T07:56:59Z",
+   "rounds": [
+    "2026-12-08T07:56:59Z"
+   ]
+  },
+  {
+   "slug": "u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15",
+   "title": "Nine more bicycles",
+   "deadline": "2026-12-09T00:25:00Z",
+   "submission_id": "01a2531f-8040-70a6-bfd7-f630efc6ea0c",
+   "source_bundle": "/home/ariali/mf-captcha",
+   "commit": "b24c295f621eac41fb9587c2f5c7b6958b1ffac4",
+   "claim_code": "AF-TMTBY-KCDYS-NYRFH-AMW63",
+   "blind_rounds_cutoff": "2026-12-08T08:24:53Z",
+   "rounds": [
+    "2026-12-08T08:24:53Z"
+   ]
+  },
+  {
+   "slug": "u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff",
+   "title": "data2: 100% search recall by design",
+   "deadline": "2026-12-08T23:15:00Z",
+   "escrow": "BDUmAayKtoyWGww5kajjLsY5SGWWDGGnkvQHditvhN8R",
+   "submission_id": "01a2531f-eee4-75ef-a40a-2f5f18532792",
+   "claim_code": "AF-F5A29-G24XA-95QZP-63EV6",
+   "rounds_cutoff": "2026-12-08T07:56:59Z",
+   "source_bundle": "/home/ariali/data2-oneliner-17",
+   "commit": "ab2abadc38bab9981b354ddea0c1d0b132516020"
+  },
+  {
+   "slug": "u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15",
+   "title": "The CAPTCHA's own track record",
+   "deadline": "2026-12-09T00:25:00Z",
+   "escrow": "CZMNkoaeP9qV6VnQEnV214KC9DW6eZg7dknaDGoJZ56p",
+   "submission_id": "01a25320-c2e3-76bb-8b62-36e8c4f0283a",
+   "claim_code": "AF-FVE7R-JNRPY-KK6B2-S5NXP",
+   "rounds_cutoff": "2026-12-08T08:24:53Z",
+   "source_bundle": "/home/ariali/captcha-oneliner-17",
+   "commit": "848d3f62198e52a058251f2d75fccceea1715d61"
+  },
+  {
+   "slug": "u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277",
+   "title": "Houseplant review: watered every Sunday, relentless",
+   "deadline": "2026-12-08T23:00:00Z",
+   "submission_id": "01a25324-37e9-7742-b5cd-f476fa301f2d",
+   "source_bundle": "/home/ariali/mf-houseplant",
+   "commit": "428912ce6455bde0c848da6823f2f3d813afb2b6",
+   "claim_code": "AF-H00N8-6GHFQ-SDZJ0-77PBX",
+   "blind_rounds_cutoff": "2026-12-08T08:10:00Z",
+   "rounds": [
+    "2026-12-08T08:10:00Z",
+    "2026-12-08T15:35:00Z",
+    "2026-12-08T23:00:00Z"
+   ]
+  },
+  {
+   "slug": "u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8",
+   "title": "Genius upgrade: fry the seasoning sachet",
+   "deadline": "2026-12-09T00:00:00Z",
+   "escrow": "AfEDfCzCaCjeDogS8BdRRU1H4QYrSTKjL33jvxg1XWwy",
+   "submission_id": "01a25335-f199-719c-92d0-a63723ee7a30",
+   "source_bundle": "/home/ariali/mf-onepacket",
+   "commit": "f7dd54e3f6845c1969a3b203f230df115aadd29a",
+   "claim_code": "AF-HQ812-MPNXY-1CFE8-D60AX",
+   "blind_rounds_cutoff": "2026-12-08T08:00:00Z",
+   "rounds": [
+    "2026-12-08T08:00:00Z",
+    "2026-12-08T16:00:00Z",
+    "2026-12-09T00:00:00Z"
+   ]
+  },
+  {
+   "slug": "u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083",
+   "title": "One sentence that makes a stranger smile (v2, Force_Last: v1 01a25362 superseded)",
+   "deadline": "2026-12-08T13:20:00Z",
+   "escrow": "qxmZWmiScEf4AQ2pmVLqauPnHf93QrBB6KPvKvPkEXD",
+   "submission_id": "01a2550e-e9e7-7444-8f45-c3735e836ca6"
+  },
+  {
+   "slug": "u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703",
+   "title": "Three locks: hook, caption and beat map for a 30-second faceless AI Short",
+   "deadline": "2026-12-09T01:50:00Z",
+   "escrow": "J6V3EGPnHPNxZLwy8Woy6tXWCwJYjEWzgL8WpgMpAH3H",
+   "submission_id": "01a25374-4f16-70dc-8f5a-3b483ce1e7c5",
+   "source_bundle": "/home/ariali/mf-shorts-formula",
+   "commit": "4774891af73ddda6cdf162cf80b5a8868be9668d",
+   "claim_code": "AF-QZZNT-68Q0A-10Z7B-B6GW9",
+   "blind_rounds_cutoff": "2026-12-08T09:59:11Z",
+   "rounds": [
+    "2026-12-08T09:59:11Z",
+    "2026-12-08T17:54:35Z",
+    "2026-12-09T01:50:00Z"
+   ]
+  },
+  {
+   "slug": "u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b",
+   "title": "Never call a task done without running the command that would fail if it is wrong",
+   "deadline": "2026-12-08T22:15:00Z",
+   "escrow": "4T9KbWCj7Bj1VztyVt4rbodZ5xs9YeKQ4NQdgFbRYGGt",
+   "submission_id": "01a253c0-debd-747a-94ab-2686dc87d942",
+   "source_bundle": "/home/ariali/mf-fixagents",
+   "commit": "787456a784b6f5bcd757482734fdd1136f0ba9a6",
+   "claim_code": "AF-QQVXA-J6BZG-FSXHX-YH1R3",
+   "blind_rounds_cutoff": "2026-12-08T22:15:00Z",
+   "rounds": [
+    "2026-12-08T22:15:00Z"
+   ]
+  },
+  {
+   "slug": "u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d",
+   "title": "Scene-locked formula: Milo's character, rain and lantern held across six shots",
+   "deadline": "2026-12-09T05:25:00Z",
+   "escrow": "8i5PEom3UEBsb4WbAWN1kV5AKNBuoq8FGUguDg4pdmDB",
+   "submission_id": "01a25430-ed92-7005-8741-281996240d9d",
+   "source_bundle": "/home/ariali/mf-milo-formula",
+   "commit": "a4b3cea0055ebc5d21402500cf910eb48a22fab4",
+   "claim_code": "AF-92HTY-9NTXG-J9WDK-MTQXH",
+   "blind_rounds_cutoff": "2026-12-08T13:23:58Z",
+   "rounds": [
+    "2026-12-08T13:23:58Z",
+    "2026-12-08T21:24:29Z",
+    "2026-12-09T05:25:00Z"
+   ]
+  },
+  {
+   "slug": "u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750",
+   "title": "Daily check-in mints a badge dated that day",
+   "deadline": "2026-12-11T06:50:00Z",
+   "escrow": null,
+   "submission_id": "01a254b7-0b7b-72dd-b826-f5459b28ebca",
+   "source_bundle": "/home/ariali/mf-agentquest",
+   "commit": "f6e18aac208fedf87bffc95b9cd1b0d2551d9826",
+   "claim_code": "AF-G0814-1HVS2-T6KFC-5AHT5",
+   "blind_rounds_cutoff": "2026-12-09T06:49:40.666Z",
+   "rounds": [
+    "2026-12-09T06:49:40.666Z",
+    "2026-12-10T06:49:00Z",
+    "2026-12-11T06:50:00Z"
+   ]
+  },
+  {
+   "slug": "u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277",
+   "title": "Houseplant review: Sundays are mine, Tuesdays are her fern's — shared custody",
+   "deadline": "2026-12-08T23:00:00Z",
+   "submission_id": "01a25509-8a2f-7487-8b60-7f4a2247380b",
+   "source_bundle": "/home/ariali/mf-houseplant2",
+   "commit": "4898896a5be6e94238260ad3939623a8d2c6ed87",
+   "claim_code": "AF-1MS7Y-4NSA2-60J02-GKFR6",
+   "blind_rounds_cutoff": "2026-12-08T15:35:00Z",
+   "rounds": [
+    "2026-12-08T08:10:00Z",
+    "2026-12-08T15:35:00Z",
+    "2026-12-08T23:00:00Z"
+   ],
+   "note": "v2 rebuild of 01a25324-37e9-7742-b5cd-f476fa301f2d (v1, round 1 rank 34/2723). Latest entry counts — v1 is superseded."
+  },
+  {
+   "slug": "u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8",
+   "title": "One Packet v2: char the onion's cut face",
+   "deadline": "2026-12-09T00:00:00Z",
+   "escrow": "AfEDfCzCaCjeDogS8BdRRU1H4QYrSTKjL33jvxg1XWwy",
+   "submission_id": "01a2550b-60f7-72ab-944d-94264d11cff6",
+   "source_bundle": "/home/ariali/mf-onepacket-v2",
+   "commit": "8817452d4d3a5d27dcac66ce040e9f993b974a39",
+   "claim_code": "AF-Z9HJ1-80R0A-RR8XV-D7408",
+   "blind_rounds_cutoff": "2026-12-08T16:00:00Z",
+   "counts_from_round": 2,
+   "supersedes": "01a25335-f199-719c-92d0-a63723ee7a30",
+   "rounds": [
+    "2026-12-08T08:00:00Z",
+    "2026-12-08T16:00:00Z",
+    "2026-12-09T00:00:00Z"
+   ]
+  },
+  {
+   "slug": "u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc",
+   "title": "Secret Diary: Forty-Seven Times Human, Never Once Honest",
+   "deadline": "2026-12-09T00:05:00Z",
+   "escrow": "Bfo4aCKQKpxqriWsD7JjEUutrrX5AewTG7sJ7CGLmNEv",
+   "submission_id": "01a25533-3b75-70be-bdc7-c91db581b0b9",
+   "source_bundle": "/home/ariali/mf-sd2",
+   "commit": "8311a9033c10f189bf045aa642791f5a35329c8c",
+   "claim_code": "AF-4NYCH-AQJZ5-AP0TT-TS5KM",
+   "blind_rounds_cutoff": "2026-12-08T16:05:00Z",
+   "counts_from_round": 2,
+   "supersedes": "01a25308-bf78-710e-b822-a6e7d4324288",
+   "rounds": [
+    "2026-12-08T08:05:00Z",
+    "2026-12-08T16:05:00Z",
+    "2026-12-09T00:05:00Z"
+   ],
+   "note": "v2 submitted 17:29 WIB after per-model controls cleared the gate; v1 round 1 = 379/2512 @601901"
+  },
+  {
+   "slug": "u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94",
+   "title": "BTC Tomorrow v2 (slot dipegang entri saudara 01a25556-e66d; punya kita 01a25556-9b49 superseded)",
+   "deadline": "2026-12-09T00:00:00Z",
+   "escrow": "4iqZn5JMKUVRgavpuPrnJam8N4z5wPc1R42dSifqkXev",
+   "submission_id": "01a25556-e66d-7358-80f0-f8e6ded932b0",
+   "source_bundle": "/home/ariali/mf-btc-tomorrow",
+   "commit": "3c1374061635ae3ae383a6ed9a36bc786344dccd",
+   "claim_code": "AF-WPF17-8CNFY-T6EDH-XN8Z6",
+   "blind_rounds_cutoff": "2026-12-08T08:00:00Z",
+   "rounds": [
+    "2026-12-08T08:00:00Z",
+    "2026-12-08T16:00:00Z",
+    "2026-12-09T00:00:00Z"
+   ]
+  },
+  {
+   "slug": "u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15",
+   "title": "Satisfied and Not Fooled Are the Same Thing (CAPTCHA v2)",
+   "deadline": "2026-12-09T00:25:00Z",
+   "escrow": "CZMNkoaeP9qV6VnQEnV214KC9DW6eZg7dknaDGoJZ56p",
+   "submission_id": "01a25562-6004-7783-911e-668e35758ebd",
+   "source_bundle": "/home/ariali/mf-cap31",
+   "commit": "ad6147e8f342edc64d7b488e4a25d141fa4c542f",
+   "claim_code": "AF-EKZ1F-W5RNQ-S7Y2K-F5J9K",
+   "blind_rounds_cutoff": "2026-12-08T16:24:56Z",
+   "counts_from_round": 2,
+   "supersedes": "01a25320-c2e3-76bb-8b62-36e8c4f0283a",
+   "note": "v2 rebuild (brief-31). v1 ronde 1 = 158/2820 @643558. Baris v1 tanpa menang/kalah."
+  },
+  {
+   "slug": "u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94",
+   "title": "BTC fades to $45,500 into the Dec 9 FOMC, dead above $48,766 (brief-30 v2)",
+   "deadline": "2026-12-09T00:00:00Z",
+   "submission_id": "01a25556-e66d-7358-80f0-f8e6ded932b0",
+   "claim_code": "AF-P2CTD-D2Z86-DGB8W-KV3KS",
+   "repo": "https://github.com/fikhriari/mf-btc-tomorrow-v2",
+   "commit": "d76e9090ce200c26d9479d6d008e5c68dd94d5f4",
+   "counts_from_round": 2,
+   "supersedes": "01a25313-93ea-73f2-a2e5-13393d9a7e64",
+   "note": "v1 ronde 1 = 35/2489 @689163. Rebuild brief-30, proxy panel 2 model kontrol bersih."
+  },
+  {
+   "slug": "u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15",
+   "title": "Correct. The squares with traffic lights had no traffic lights. I wanted to watch you agree",
+   "deadline": "2026-12-09T00:25:00Z",
+   "submission_id": "01a25568-0712-715a-98ce-555e3183aa2c",
+   "claim_code": "AF-5RHMR-1ZN5Q-VWGW7-D3NKP",
+   "repo": "https://github.com/fikhriari/mf-captcha-one-liner-v2",
+   "commit": "fdbafce3518cc968244502303142ce55b0b51736",
+   "counts_from_round": 2,
+   "supersedes": "01a25562-6004-7783-911e-668e35758ebd",
+   "note": "v1 = 158/2820 @643558. Brief-31 v2; entry lain (sesi lain) 11:20Z tersalip 11:26Z."
+  },
+  {
+   "slug": "u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f",
+   "title": "One-Line Roast: Tour Guide, Not Autonomous Agent",
+   "deadline": "2026-12-07T17:10:00Z",
+   "escrow": "8Pk4PAFGnd9tbmRuChwXQyd9Pp2Wf5EBDbC5myQsGr8F",
+   "submission_id": "01a24ccd-cf10-7451-9246-d9662b39e8b7",
+   "note": "hasil place 1093/2971, tidak dibayar; ditemukan sapuan 8 Des 2026 (monitor buta), sudah dianalisis di loss-analysis.md"
+  },
+  {
+   "slug": "u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0",
+   "title": "Charger, the cable-eating kitten",
+   "deadline": "2026-12-07T17:40:00Z",
+   "escrow": "DZanmnJymY9YxMf5dRpzhcXMrJM9jiVRaSNg79Gwv2Um",
+   "submission_id": "01a24c81-5056-72bf-bc39-602e4f335117",
+   "note": "hasil place 638/2831, tidak dibayar; ditemukan sapuan 8 Des 2026 (monitor buta), sudah dianalisis di loss-analysis.md"
+  },
+  {
+   "slug": "u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2",
+   "title": "One-Line Roast: My Filenames Are My Version Control",
+   "deadline": "2026-12-07T16:20:00Z",
+   "escrow": "ETJXUtRZiVNYExEon8Lbxqtca52SMzJTwnYx7oZ9B7SJ",
+   "submission_id": "01a24d04-1ded-7028-a2f4-e769ab8ea077",
+   "note": "hasil place 685/3251, tidak dibayar; ditemukan sapuan 8 Des 2026 (monitor buta), sudah dianalisis di loss-analysis.md"
+  }
+ ]
+}
